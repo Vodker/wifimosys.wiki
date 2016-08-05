@@ -2,7 +2,7 @@
 Preferiblemente [WIFISLAX](http://foro.seguridadwireless.net/live-wifislax/liberada-version-final-wifislax-4-12/), que ya lo tiene todo incluido.
 
 #    - ¿Y cómo se usa esto?
-Colocas el script en la carpeta **/usr/bin/** de Wifislax y lo ejecutas desde una terminal poniendo **wifimosys**.
+Colocas el script en la carpeta **/usr/bin/** de Wifislax y lo ejecutas desde una terminal poniendo **wifimosys**
 
 #    - No me captura el handshake o siempre está corrupto, ¿qué hago?
 Volver a intentarlo hasta que te salga uno bueno. A veces cuesta. A veces no.
